@@ -4,9 +4,9 @@ title: "Usage"
 
 ## Mermaid UML Diagrams Macro
 
-The **Render Mermaid UML Diagrams** macro (<https://mermaid-js.github.io/mermaid/#/>) uses Mermaid to render UML diagrams. It allows you to define UML diagrams in plain-text format just like Markdown.
+The **Render Mermaid UML Diagrams** macro (<https://mermaid.js.org/>) uses Mermaid to render UML diagrams. It allows you to define UML diagrams in plain-text format just like Markdown.
 
-For a live editor to draft your diagrams, please try <https://mermaidjs.github.io/mermaid-live-editor>.
+For a live editor to draft your diagrams, please try <https://mermaid.live/>.
 
 In the Confluence editor, open the **Select macro** dialog. The macro name is **Render Mermaid UML Diagrams**.
 
@@ -46,7 +46,7 @@ Save the page, and the UML diagram will be rendered.
 
 The **Render PlantUML Diagrams** macro (<https://plantuml.com/>) uses PlantUML to render UML diagrams. It allows you to define UML diagrams in plain-text format just like Markdown.
 
-For a live editor to draft your diagrams, please try <http://www.plantuml.com/plantuml>.
+For a live editor to draft your diagrams, please try <https://editor.plantuml.com/>.
 
 In the Confluence editor, open the **Select macro** dialog. The macro name is **Render PlantUML Diagrams**.
 
@@ -74,7 +74,7 @@ Save the macro, and the UML diagram will be rendered.
 
 ## Graphviz Diagrams Macro
 
-The Graphviz layout programs (<https://www.graphviz.org/>) take descriptions of graphs in a simple text language, and make diagrams in useful formats, such as images and SVG for web pages; PDF or Postscript for inclusion in other documents; or display in an interactive graph browser. Graphviz has many useful features for concrete diagrams, such as options for colors, fonts, tabular node layouts, line styles, hyperlinks, and custom shapes.
+The Graphviz layout programs (<https://graphviz.org/>) take descriptions of graphs in a simple text language, and make diagrams in useful formats, such as images and SVG for web pages; PDF or Postscript for inclusion in other documents; or display in an interactive graph browser. Graphviz has many useful features for concrete diagrams, such as options for colors, fonts, tabular node layouts, line styles, hyperlinks, and custom shapes.
 
 You can find more Graphviz examples [here](https://graphs.grevian.org/example).
 
@@ -109,7 +109,7 @@ Save the page, and the Graphviz diagram will be rendered.
 
 ### Flowchart
 
-Flowcharts can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/flowchart>.
+Flowcharts can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/flowchart.html>.
 
 ![Input](../../../assets/-MfRk3r-aZ5wr1KNon7F.png)
 
@@ -117,7 +117,7 @@ Flowcharts can be rendered with Mermaid. See more <https://mermaid-js.github.io/
 
 ### Sequence diagram
 
-Sequence diagrams can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/sequenceDiagram>.
+Sequence diagrams can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/sequenceDiagram.html>.
 
 ![Input](../../../assets/-MfRkuCcrDHX912SRYh-.png)
 
@@ -125,7 +125,7 @@ Sequence diagrams can be rendered with Mermaid. See more <https://mermaid-js.git
 
 ### Class diagram
 
-Class diagrams can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/classDiagram>.
+Class diagrams can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/classDiagram.html>.
 
 ![Input](../../../assets/-MfRn3mlJrz1YqR05FCh.png)
 
@@ -133,7 +133,7 @@ Class diagrams can be rendered with Mermaid. See more <https://mermaid-js.github
 
 ### State diagram
 
-State diagrams can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/stateDiagram>.
+State diagrams can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/stateDiagram.html>.
 
 ![Input](../../../assets/-MfRp3169SHX4uJdp1Yc.png)
 
@@ -141,7 +141,7 @@ State diagrams can be rendered with Mermaid. See more <https://mermaid-js.github
 
 ### Entity Relationship diagram
 
-Entity Relationship diagrams can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/entityRelationshipDiagram>.
+Entity Relationship diagrams can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/entityRelationshipDiagram.html>.
 
 ![Input](../../../assets/-MfRpqQjT8zOQQf8Q3nk.png)
 
@@ -149,7 +149,7 @@ Entity Relationship diagrams can be rendered with Mermaid. See more <https://mer
 
 ### User Journey
 
-User Journey can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/user-journey>.
+User Journey can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/userJourney.html>.
 
 ![Render](../../../assets/-MfRqQFLOuW7X7WTD9sp.png)
 
@@ -157,7 +157,7 @@ User Journey can be rendered with Mermaid. See more <https://mermaid-js.github.i
 
 ### Gantt chart
 
-Gantt charts can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/gantt>.
+Gantt charts can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/gantt.html>.
 
 ![Input](../../../assets/-MfRrtD1vjpuuDNkExc4.png)
 
@@ -165,7 +165,7 @@ Gantt charts can be rendered with Mermaid. See more <https://mermaid-js.github.i
 
 ### Pie chart
 
-Pie charts can be rendered with Mermaid. See more <https://mermaid-js.github.io/mermaid/#/pie>.
+Pie charts can be rendered with Mermaid. See more <https://mermaid.js.org/syntax/pie.html>.
 
 ![Input](../../../assets/-MfRsgjEHSnhzr0UTnqv.png)
 
