@@ -2,19 +2,39 @@
 title: "Usage (without browser extension)"
 ---
 
-## Notice
+## Release 2 (Forge)
 
-> **It is recommended to use this Jira app with browser extension, since the combination provides the flexibility to write LaTeX in everwhere: Summary, Description, Comment, custom fields, etc. Please see the instructions here** [**https://docs.fulstech.com/latex/latex-for-jira/jira-cloud/usage-with-browser-extension/**](../usage-with-browser-extension/)**.**
+Open an issue and select **LaTeX** from the issue's apps to show the panel. The panel renders the app's **LaTeX text** field. Other text fields on the same issue keep their own values. You can use the panel without installing a browser extension.
 
-## Overview
+1. Open **LaTeX** and select **Edit**. You need permission to edit the issue in its current workflow status.
+2. Enter `{latex}x^2{latex}` and select **Save**. The panel displays x squared.
+3. Reload the issue to see the equation again. Select **Edit** to reopen its source.
+
+When your site upgrades from Connect, open the panel on an issue that already has a formula. The panel uses the existing field and its saved source.
+
+### Edit the field in Jira
+
+You can also enter the same source in **LaTeX text** on the Create screen, in issue details, or in Jira's newer transition editor. In bulk edit, select **LaTeX text**, enter the source, then check the selected issues and value in the preview before confirming.
+
+The classic transition dialog shows the field as JSON. Keep the object Jira displays and change the value inside the quotes for `text`. For example, this saves x squared:
+
+```json
+{"text":"{latex}x^2{latex}"}
+```
+
+If the field is missing, ask your Jira admin to check the field context and screen for your project and issue type. On a team-managed project, add the app field to the project and the relevant work-type layout.
+
+## Connect 1.x
+
+These instructions and screenshots apply to sites running the Connect version. For rendering in Summary, Description and Comments, see the [browser extension guide](../usage-with-browser-extension/).
 
 After installing and starting the trial period, the app will add a custom field name **LaTeX text** to the Jira instance.
 
 The first step is to add the custom field **LaTeX text** to issue types and projects.
 
-## For classic Jira projects
+### For classic Jira projects
 
-### Associate the LaTeX custom field to issue screens
+#### Associate the LaTeX custom field to issue screens
 
 Navigate to the **Custom fields** page.
 
@@ -30,13 +50,13 @@ Search for the custom field **LaTeX text** and add it to screens.
 
 ![LaTeX for Jira](../../../assets/external-fbb4b8de05d114fb.png)
 
-### Add the **LaTeX** panel to the issue screen
+#### Add the **LaTeX** panel to the issue screen
 
 On an issue view, click on the “three dots” icon and select **LaTeX**.
 
 ![LaTeX for Jira](../../../assets/external-5c4fd8126a9a7c6c.png)
 
-## For Next-gen Jira projects
+### For Next-gen Jira projects
 
 Click on **Project settings** on the left sidebar.
 
@@ -60,13 +80,13 @@ Drag the **LaTeX text** field from the right sidebar and drop it into the **Desc
 
 ![LaTeX for Jira](../../../assets/external-38167e93e6f3f532.png)
 
-## Add LaTeX formulas to an issue
+### Add LaTeX formulas to an issue
 
 Click on the **Edit** button.
 
 ![LaTeX for Jira](../../../assets/external-a6a7931ffa877c47.png)
 
-**Please do not edit the custom field itself. Whenever you want to add or modify the formulas, please use the app’s Edit button.**
+On Connect, use the panel’s **Edit** button to add or change formulas.
 
 The LaTeX content is wrapped around by **{latex}…{latex}**.
 
