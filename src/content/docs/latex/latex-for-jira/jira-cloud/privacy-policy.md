@@ -16,7 +16,9 @@ Uninstalling the app does not trigger an immediate purge of the renderer cache. 
 
 ## Operational logs
 
-Forge may record diagnostic details when a field operation fails. Google Cloud records service request metadata, such as the renderer endpoint and HTTP response status. Forge sends each formula in the HTTPS request body for rendering. The renderer does not routinely write that body to its logs. Field saves and equation rendering do not depend on sharing logs.
+Under this notice, the app excludes end-user data from its logs. Fulstech does not process or store end-user data in logs outside Atlassian or share logs containing end-user data with third parties. Saving a field and rendering an equation do not require log sharing.
+
+Google Cloud records operational metadata for renderer requests, such as the endpoint and HTTP response status. Forge sends the formula in the HTTPS request body so the renderer can generate the equation image.
 
 The Google Cloud project's default log bucket retains entries for 30 days and its required audit-log bucket retains entries for 400 days.
 
