@@ -4,9 +4,9 @@ title: "Overview"
 
 > **If you are using Jira Data Center or Jira Server, please see** [**this page**](../../jira-data-center-and-jira-server/overview/)**.**
 
-Use the **LaTeX** issue panel to view equations in the **LaTeX text** custom field. The [usage guide](../usage/) covers editing and rendering for both Release 2 (Forge) and Connect 1.x.
+Open the **LaTeX** panel on a Jira issue to read equations stored in its **LaTeX text** field. To enter a formula and check the result, follow the [usage guide](../usage/).
 
-In Release 2, Jira holds the field source. To render an equation, the panel sends its formula and display mode to Fulstech’s rendering service in the United States. The service caches recent rendered results in memory until eviction or instance shutdown. See the [Release 2 privacy notice](../privacy-policy/) for storage, permissions and operational logs.
+The [Release 3 preview](../release-3/) explains the move to rendering inside Atlassian Forge. For Release 2, the panel sends each formula to a US rendering service. See the privacy notice for your version: [Release 3](../release-3-privacy/) or [Release 2](../privacy-policy/).
 
 Rendering in Summary, Description and Comments uses a separate [browser extension](../usage-with-browser-extension/).
 

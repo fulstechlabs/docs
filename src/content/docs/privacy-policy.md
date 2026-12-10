@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 ---
 
-For the Forge release of LaTeX Math for Jira Cloud, the [Release 2 privacy notice](../latex/latex-for-jira/jira-cloud/privacy-policy/) applies instead of the general statements below. It explains which data the app sends to its US renderer.
+LaTeX Math for Jira Cloud has version-specific notices for its Forge issue panel. [Release 2](../latex/latex-for-jira/jira-cloud/privacy-policy/) uses a US rendering service. The [Release 3 preview](../latex/latex-for-jira/jira-cloud/release-3-privacy/) describes rendering within Atlassian and the data stored in Jira.
 
 To keep it simple:
 

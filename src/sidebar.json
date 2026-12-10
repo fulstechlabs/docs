@@ -503,6 +503,10 @@
                 "slug": "latex/latex-for-jira/jira-cloud/usage"
               },
               {
+                "label": "Release 3 preview",
+                "slug": "latex/latex-for-jira/jira-cloud/release-3"
+              },
+              {
                 "label": "Support",
                 "slug": "latex/latex-for-jira/jira-cloud/support"
               }
