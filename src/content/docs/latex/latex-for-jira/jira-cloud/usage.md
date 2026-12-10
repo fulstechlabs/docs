@@ -2,7 +2,7 @@
 title: "Usage (without browser extension)"
 ---
 
-## Release 2 (Forge)
+## Forge issue panel (Releases 2 and 3)
 
 Open an issue and select **LaTeX** from the issue's apps to show the panel. The panel renders the app's **LaTeX text** field. Other text fields on the same issue keep their own values. You can use the panel without installing a browser extension.
 
@@ -11,6 +11,18 @@ Open an issue and select **LaTeX** from the issue's apps to show the panel. The 
 3. Reload the issue to see the equation again. Select **Edit** to reopen its source.
 
 When your site upgrades from Connect, open the panel on an issue that already has a formula. The panel uses the existing field and its saved source.
+
+### Write several equations in Release 3
+
+Enclose each equation separately. Use `{latex-inline}x^2{latex-inline}` for inline math or `{latex-block}\frac{2}{5}{latex-block}` for a displayed fraction. The panel also recognizes the Connect form `{latex}…{latex}` and the delimiter pairs `//( … //)` and `//[ … //]`.
+
+Each equation has its own LaTeX definitions. If a custom command appears in red, put its definition inside the same pair of delimiters as the command. For example:
+
+```text
+{latex}\newcommand{\sq}[1]{#1^2}\sq{x}{latex}
+```
+
+If the panel reports a missing brace, select **Edit**, fix the indicated formula and save. Other valid equations on the issue can still display.
 
 ### Edit the field in Jira
 
