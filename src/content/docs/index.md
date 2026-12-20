@@ -27,7 +27,7 @@ Welcome to Fulstech. We develop high-quality Jira and Confluence Apps. Our custo
 
 [Table Custom Field for Jira Cloud](custom-fields/table-custom-field-for-jira-cloud/overview/)
 
-[Mermaid UML Diagrams and Graphviz Diagrams for Jira](whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/overview/)
+[Mermaid for Jira Cloud](whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/overview/) · [Mermaid and Graphviz for Jira Data Center and Server](whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-data-center-and-jira-server/overview/)
 
 [Excalidraw for Jira](whiteboarding-and-diagramming/excalidraw-for-jira/jira-cloud/overview/)
 

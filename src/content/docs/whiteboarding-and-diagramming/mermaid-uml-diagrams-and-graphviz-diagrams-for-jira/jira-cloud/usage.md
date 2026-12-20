@@ -1,8 +1,10 @@
 ---
-title: "Usage"
+title: "Use the Connect version"
 ---
 
-After installing and starting the trial period, the app will add a custom field name **UML text** to the Jira instance.
+These steps describe the **Connect** app, including the older Jira names for project settings. For Release 2, use the [Forge guide](../forge-successor/).
+
+The Connect app adds the **UML text** custom field to Jira.
 
 The first step is to add the custom field **UML text** to issue types and projects.
 

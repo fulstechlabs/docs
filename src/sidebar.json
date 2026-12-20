@@ -639,22 +639,42 @@
     "label": "Whiteboarding and Diagramming",
     "items": [
       {
-        "label": "Mermaid UML Diagrams and Graphviz Diagrams for Jira",
+        "label": "Diagrams for Jira",
         "items": [
           {
-            "label": "Jira Cloud",
+            "label": "Mermaid for Jira Cloud",
             "items": [
               {
                 "label": "Overview",
                 "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/overview"
               },
               {
-                "label": "Usage",
+                "label": "Use Connect",
                 "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/usage"
               },
               {
-                "label": "Support",
+                "label": "Create diagrams on Forge",
+                "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/forge-successor"
+              },
+              {
+                "label": "Set up fields and upgrade",
+                "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/administration"
+              },
+              {
+                "label": "Search and export",
+                "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/search"
+              },
+              {
+                "label": "Security and data",
+                "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/security-and-data"
+              },
+              {
+                "label": "Troubleshooting and support",
                 "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/support"
+              },
+              {
+                "label": "Release notes",
+                "slug": "whiteboarding-and-diagramming/mermaid-uml-diagrams-and-graphviz-diagrams-for-jira/jira-cloud/release-notes"
               }
             ],
             "collapsed": true
